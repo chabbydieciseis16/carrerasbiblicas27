@@ -1,4 +1,6 @@
-# Carreras Bíblicas 64
+# Turbo Héroes: carreras bíblicas
+
+by Nabby Ministerio
 
 Juego de carreras en 3D con personajes de la Biblia. Funciona en computadora y celular, sin instalar nada y sin cuenta.
 
@@ -11,6 +13,12 @@ Juego de carreras en 3D con personajes de la Biblia. Funciona en computadora y c
 5. Espera uno o dos minutos. Tu juego queda en `https://TU-USUARIO.github.io/NOMBRE-DEL-REPOSITORIO/`.
 
 Para actualizarlo, sube otra vez los archivos encima de los anteriores.
+
+## Instalarlo como aplicación
+
+- **Computadora:** ábrelo en Chrome o Edge y toca **Instalar en este aparato**, o el ícono de instalar de la barra de dirección. Queda en el escritorio y en el menú Inicio.
+- **Android:** ábrelo en Chrome, menú de tres puntos, **Instalar app**.
+- **iPhone:** ábrelo en Safari, **Compartir → Agregar a inicio**.
 
 ## Jugar con amigos
 

@@ -44,7 +44,7 @@ Los controles N64 USB funcionan con Chrome o Edge en computadora. Si algún bot�
 
 ## Qué se guarda
 
-Los mejores tiempos y la tabla de campeones se guardan en cada navegador. No hay servidor ni base de datos.
+Los mejores tiempos y la tabla de campeones y las copas ganadas se guardan en cada navegador. No hay servidor ni base de datos.
 
 ## Con qué está hecho
 
